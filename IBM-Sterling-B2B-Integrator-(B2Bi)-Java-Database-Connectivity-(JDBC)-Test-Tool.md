@@ -121,7 +121,6 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 **Support/Feedback**
 
 Please contact the creators of this tool via email
-
-<br>Andrey Furukin - andrey.furukin1@ibm.com
-<br>Frank Bocinec - fbocinec@us.ibm.com
-<br>Ryan Wood - woodry@us.ibm.com
+ * Andrey Furukin - andrey.furukin1@ibm.com
+ * Frank Bocinec - fbocinec@us.ibm.com
+ * Ryan Wood - woodry@us.ibm.com
