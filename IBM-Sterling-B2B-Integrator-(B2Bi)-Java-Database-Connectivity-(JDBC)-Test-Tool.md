@@ -1,0 +1,131 @@
+Download DBConnTest version 2 - [DBConnTestV2.jar](https://github.com/afuruk/DBConnTest/blob/master/DBConnTestV2.jar)
+
+**JDBC Database Connection Tool **
+
+**Overview**
+
+The B2Bi JDBC Tester (DBConnTest.jar) introduces a way to troubleshoot, validate, and test JDBC connections to a database.
+
+This tool meets the need of a Java Program for testing JDBC connections.  IBM Sterling B2B Integrator supports JDBC Type-4 drivers  to connect to a database.
+
+
+**Download**
+
+Download the DBConnTest.zip
+
+The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt.
+
+
+**Use Case Scenarios:**
+
+- Test the jdbc connection for a brand new installation/upgrade of B2Bi, using the same Java version and JDBC driver as required by the B2Bi system requirements
+- Test the B2Bi jdbc driver from the  <B2Bi-install>/dbjar/jdbc/ directory
+- Test 3rd party pool connections
+- Troubleshoot "db connection failed" type errors
+- Validate database connection credentials such as user name, password, host name and port
+
+
+**Property File Parameters**
+
+| Parameter	   |     Valid Value |
+|:-------------:|:----------------|
+| DB_VENDOR | <ul><li>Oracle</li><li>DB2</li><li>MSSQL</li><li>DB2i_app</li><li>DB2i_toolbox</li></ul> |
+|DB_HOST|IP or Host Name of Database Server|
+|DB_PORT|TCP/IP Database Port|
+|DB_DATA|Database Catalogue Name (SID or ServiceName in Oracle)|
+|DB_USER|Database User|
+|DB_PASS|Database Password|
+|DRIVER_PATH|<ul><li>Full Path to Type 4 JDBC Driver</li><li>Example: /opt/jdbc/ojdbc7.jar</li><li>For Windows "\" escape characters are required. Example: C\:\\ORACLE\\Driver\\ojdbc7.jar</li></ul>|
+
+
+**Installation**
+
+1) Download DBConnTest.zip and unzip all the contents into the same directory
+2) Edit dbconntest.properties
+
+> Fill in parameters:
+> <br>DB_VENDOR=
+> <br>DB_HOST=
+> <br>DB_PORT=
+> <br>DB_DATA=
+> <br>DB_USER=
+> <br>DB_PASS=
+> <br>DRIVER_PATH=
+
+3)  Open command prompt to the directory with the extracted DBConnTest.zip files and the edited dbconntest.properties.
+
+> Execute the following command:
+`java -jar DBConnTest.jar`
+
+4)  If testing a B2Bi connection use the same Java executable that the application is using.
+> Example Linux/Unix: `/tmp/DBConnTest]$ /path/to/B2Bi/install/jdk/bin/java -jar DBConnTest.jar`
+> <br>Example Windows: `C:\temp\DBConnTest> C:\path\to\B2Bi\install\jdk\bin\java.exe -jar DBConnTest.jar`
+
+
+<br><br>
+
+**Usage of dbconntest.properties**
+<br>**Example Pools:**
+
+**MSSQL Example**
+> DB_VENDOR=MSSQL
+> <br>DB_HOST=192.168.1.5
+> <br>DB_PORT=1433
+> <br>DB_DATA=SI_USER
+> <br>DB_USER=SI_USER
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=/opt/apps/dbjar/jdbc/MSSQL/sqljdbc4.jar
+
+**Oracle using Service Name Example**
+> DB_VENDOR=Oracle
+> <br>DB_HOST=192.168.1.3
+> <br>DB_PORT=1521
+> <br>DB_DATA=SERVER.COMPANY.COM  (Service Name example)
+> <br>DB_USER=SI526
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=C\:\\ORACLE\\Driver\\ojdbc7.jar
+
+**Oracle using SID Example**
+> DB_VENDOR=Oracle
+> <br>DB_HOST=192.168.1.4
+> <br>DB_PORT=1521
+> <br>DB_DATA=SERVER12C (SID example)
+> <br>DB_USER=SI_User
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=/apps/oracle/drivers/ojdbc6.jar
+
+**DB2 LUW Example**
+> DB_VENDOR=DB2
+> <br>DB_HOST=192.168.1.4
+> <br>DB_PORT=50001
+> <br>DB_DATA=sterling
+> <br>DB_USER=db2
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=/opt/apps/dbjar/jdbc/DB2/db2jcc.jar
+
+**DB2 for i Toolbox Driver Example**
+> DB_VENDOR=DB2i_toolbox
+> <br>DB_HOST=192.168.1.1
+> <br>DB_PORT=8471
+> <br>DB_DATA=B2Bi_52
+> <br>DB_USER=SI_USER
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=C\:\\Iseries\\Drivers\\jt400.jar
+
+**DB2 for i App Driver Example**
+> DB_VENDOR=DB2i_app
+> <br>DB_HOST=192.168.1.2
+> <br>DB_DATA=B2Bi_526
+> <br>DB_USER=sterling
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=/QSBI/DATA/Java/db2_classes16.jar
+
+Support/Feedback
+
+Please direct any feedback, questions or concerns to the Reply to Topic section.
+
+You may also contact the creators of this tool via email
+
+<br>Andrey Furukin - andrey.furukin1@ibm.com
+<br>Frank Bocinec - fbocinec@us.ibm.com
+<br>Ryan Wood - woodry@us.ibm.com
