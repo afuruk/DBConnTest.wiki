@@ -1,6 +1,6 @@
 Download DBConnTest version 2 - [DBConnTestV2.jar](https://github.com/afuruk/DBConnTest/blob/master/DBConnTestV2.jar)
 
-**JDBC Database Connection Tool **
+**JDBC Database Connection Tool**
 
 **Overview**
 
