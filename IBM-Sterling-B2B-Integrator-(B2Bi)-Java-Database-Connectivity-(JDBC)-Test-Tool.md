@@ -1,5 +1,3 @@
-Download DBConnTest version 2 - [DBConnTestV2.jar](https://github.com/afuruk/DBConnTest/blob/master/DBConnTestV2.jar)
-
 **JDBC Database Connection Tool**
 
 **Overview**
@@ -11,7 +9,7 @@ This tool meets the need of a Java Program for testing JDBC connections.  IBM St
 
 **Download**
 
-Download the DBConnTest.zip
+[Download the DBConnTestV2.zip](https://github.com/afuruk/DBConnTest/blob/master/DBConnTestV2.zip)
 
 The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt.
 
