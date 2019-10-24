@@ -120,11 +120,9 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 > <br>DB_PASS=password
 > <br>DRIVER_PATH=/QSBI/DATA/Java/db2_classes16.jar
 
-Support/Feedback
+**Support/Feedback**
 
-Please direct any feedback, questions or concerns to the Reply to Topic section.
-
-You may also contact the creators of this tool via email
+Please contact the creators of this tool via email
 
 <br>Andrey Furukin - andrey.furukin1@ibm.com
 <br>Frank Bocinec - fbocinec@us.ibm.com
