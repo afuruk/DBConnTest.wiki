@@ -127,7 +127,8 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 > <br>DRIVER_PATH=/opt/apps/GIS_INSTALLS/dbjar/jdbc/DB2/db2jcc.jar
 
 **DB2 for i Toolbox Driver Example**
-> DB_HOST=192.168.1.5
+> DB_VENDOR=DB2i_toolbox
+> <br>DB_HOST=192.168.1.5
 > <br>DB_PORT=8471
 > <br>DB_DATA=B2Bi_52
 > <br>DB_USER=SI_USER
@@ -136,7 +137,7 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 
 **DB2 for i App Driver Example**
 > DB_VENDOR=DB2i_app
-> <br>DB_HOST=192.168.1.2
+> <br>DB_HOST=192.168.1.6
 > <br>DB_DATA=B2Bi_526
 > <br>DB_USER=sterling
 > <br>DB_PASS=password
