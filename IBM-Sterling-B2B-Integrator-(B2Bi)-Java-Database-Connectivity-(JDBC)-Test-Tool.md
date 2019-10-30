@@ -33,10 +33,10 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 |DB_DATA|Database Catalogue Name (SID or ServiceName in Oracle)|
 |DB_USER|Database User|
 |DB_PASS|Database Password|
-|DRIVER_PATH|<ul><li>Full Path to Type 4 JDBC Driver</li><li>Example: /opt/jdbc/ojdbc7.jar</li><li>For Windows "\" escape characters are required. Example: C\:\\ORACLE\\Driver\\ojdbc7.jar</li></ul>|
+|DRIVER_PATH|<ul><li>Full Path to Type 4 JDBC Driver</li></ul>**Example (Linux):** /apps/oracle/ojdbc7.jar<br>**Example (Windows):** C\\:\\\ORACLE\\\Driver\\\ojdbc7.jar|
 |SSLTLS| Optional:<ul><li>false (default)</li><li>true</li></ul>|												(optional)
-|TRUSTSTORE_PATH | Optional (If SSLTLS=true): <ul><li>/apps/oracle/DBConnTestV2/truststore.jks</li></ul>|
-|TRUSTSTORE_PASSWORD | Optional (If SSLTLS=true): <ul><li>OracleTrustStorePasswd</li></ul> |
+|TRUSTSTORE_PATH | Optional (If SSLTLS=true): <ul><li>Path to the JKS keystore / truststore</li></ul>**Example (Linux):** /apps/oracle/DBConnTestV2/truststore.jks<br>**Example (Windows):** C\\:\\\ORACLE\\\truststore.jks|
+|TRUSTSTORE_PASSWORD | Optional (If SSLTLS=true): <ul><li>The password to the keystore / truststore specified in TRUSTSTORE_PATH</li></ul>**Example:** OracleTrustStorePasswd |
 |J2SSE_OVERRIDE_TLS | Optional (If DB_VENDOR=MSSQL): <ul><li>false (default)</li><li>true</li></ul>|
 
 **Installation**
