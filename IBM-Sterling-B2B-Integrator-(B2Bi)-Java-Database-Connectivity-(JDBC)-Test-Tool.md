@@ -62,6 +62,51 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 > Example Linux/Unix: `/tmp/DBConnTest]$ /path/to/B2Bi/install/jdk/bin/java -jar DBConnTest.jar`
 > <br>Example Windows: `C:\temp\DBConnTest> C:\path\to\B2Bi\install\jdk\bin\java.exe -jar DBConnTest.jar`
 
+**Sample Execution**
+<br>
+<pre><code>
+$ java -jar DBConnTestV2.jar
+
+  Using DB vendor -> Oracle
+
+
+Using the following properties:
+ Type:   Oracle
+ Host:   192.168.1.1
+ Port:   1721
+ Name:   orcl
+ User:   USER_5264
+ Pass:   password
+ Driver Path:    /tmp/DBConnTest/ojdbc7.jar
+
+ SSLTLS: true
+ Truststore Path: /tmp/DBConnTest/truststore.jks
+ Truststore Password: OracleTrustStorePasswd
+
+
+ Use the catalog name as an Oracle Service Name instead of SID? (y/n) y
+
+        Oracle JDBC URL:        jdbc:oracle:thin:@(DESCRIPTION=(ADDRESS_LIST =(ADDRESS=(PROTOCOL=TCPS)(HOST=192.168.1.1)(PORT=1721)))(CONNECT_DATA=(SERVICE_NAME=orcl)))
+
+        Connection successful.
+
+Run default query? (y/n) y
+
+Querying build number... SELECT PRODUCT_LABEL, BUILD_NUMBER FROM SI_VERSION WHERE PRODUCT_LABEL='SI'
+
+        Product Label   Build Number
+        SI              5020604
+
+Run custom query? (y/n) y
+Please enter the custom query: SELECT count(*) FROM ARCHIVE_INFO
+
+Running custom query... SELECT count(*) FROM ARCHIVE_INFO
+
+
+         9009
+
+All done
+</code></pre>
 
 <br><br>
 
