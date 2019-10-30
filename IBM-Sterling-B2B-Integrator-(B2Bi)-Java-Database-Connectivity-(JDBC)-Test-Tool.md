@@ -99,26 +99,35 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 > <br>TRUSTSTORE_PASSWORD=OracleTrustStorePasswd					
 
 **MSSQL Example**
-> DB_VENDOR=MSSQL
-> <br>DB_HOST=192.168.1.5
+> DB_TYPE=MSSQL
+> <br>DB_HOST=192.168.1.2
 > <br>DB_PORT=1433
 > <br>DB_DATA=SI_USER
 > <br>DB_USER=SI_USER
 > <br>DB_PASS=password
-> <br>DRIVER_PATH=/opt/apps/dbjar/jdbc/MSSQL/sqljdbc4.jar
+> <br>DRIVER_PATH=/opt/apps/GIS_INSTALLS/dbjar/jdbc/MSSQL/sqljdbc4.jar
+
+**MSSQL with TLS override Example**
+> DB_VENDOR=MSSQL
+> <br>DB_HOST=192.168.1.3
+> <br>DB_PORT=1433
+> <br>DB_DATA=SI_USER
+> <br>DB_USER=SI_USER
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=/opt/apps/GIS_INSTALLS/dbjar/jdbc/MSSQL/sqljdbc4.jar
+> <br>J2SSE_OVERRIDE_TLS=true
 
 **DB2 LUW Example**
-> DB_VENDOR=DB2
-> <br>DB_HOST=192.168.1.4
+> DB_TYPE=DB2
+> <br> DB_HOST=192.168.1.4
 > <br>DB_PORT=50001
 > <br>DB_DATA=sterling
 > <br>DB_USER=db2
 > <br>DB_PASS=password
-> <br>DRIVER_PATH=/opt/apps/dbjar/jdbc/DB2/db2jcc.jar
+> <br>DRIVER_PATH=/opt/apps/GIS_INSTALLS/dbjar/jdbc/DB2/db2jcc.jar
 
 **DB2 for i Toolbox Driver Example**
-> DB_VENDOR=DB2i_toolbox
-> <br>DB_HOST=192.168.1.1
+> DB_HOST=192.168.1.5
 > <br>DB_PORT=8471
 > <br>DB_DATA=B2Bi_52
 > <br>DB_USER=SI_USER
