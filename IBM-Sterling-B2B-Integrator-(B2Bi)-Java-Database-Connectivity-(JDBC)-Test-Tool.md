@@ -35,9 +35,9 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 |DB_PASS|Database Password|
 |DRIVER_PATH|<ul><li>Full Path to Type 4 JDBC Driver</li><li>Example: /opt/jdbc/ojdbc7.jar</li><li>For Windows "\" escape characters are required. Example: C\:\\ORACLE\\Driver\\ojdbc7.jar</li></ul>|
 |SSLTLS| Optional:<ul><li>false (default)</li><li>true</li></ul>|												(optional)
-|TRUSTSTORE_PATH | Optional: <ul><li>/apps/oracle/DBConnTestV2/truststore.jks</li></ul>|
-|TRUSTSTORE_PASSWORD | Optional: <ul><li>OracleTrustStorePasswd</li></ul> |
-
+|TRUSTSTORE_PATH | Optional (If SSLTLS=true): <ul><li>/apps/oracle/DBConnTestV2/truststore.jks</li></ul>|
+|TRUSTSTORE_PASSWORD | Optional (If SSLTLS=true): <ul><li>OracleTrustStorePasswd</li></ul> |
+|J2SSE_OVERRIDE_TLS | Optional (If DB_VENDOR=MSSQL): <ul><li>false (default)</li><li>true</li></ul>|
 
 **Installation**
 
@@ -68,6 +68,36 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 **Usage of dbconntest.properties**
 <br>**Example Pools:**
 
+**Oracle using Service Name Example**
+> DB_VENDOR=Oracle
+> <br>DB_HOST=192.168.1.1
+> <br>DB_PORT=1521
+> <br>DB_DATA=SERVER.COMPANY.COM  (Service Name example)
+> <br>DB_USER=ORA_USER
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=C\:\\ORACLE\\Driver\\ojdbc7.jar
+
+**Oracle using SID Example**
+> DB_TYPE=Oracle
+> <br>DB_HOST=192.168.1.1
+> <br>DB_PORT=1521
+> <br>DB_DATA=SERVER12C (SID example)
+> <br>DB_USER=ORA_USER
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=/apps/oracle/drivers/ojdbc6.jar
+
+**Oracle with SSL/TLS Example**
+> DB_VENDOR=Oracle
+> <br>DB_HOST=192.168.1.1
+> <br>DB_PORT=1721
+> <br>DB_DATA=orcl
+> <br>DB_USER=USER_5264
+> <br>DB_PASS=password
+> <br>DRIVER_PATH=/apps/oracle/ojdbc7.jar
+> <br>SSLTLS=true								
+> <br>TRUSTSTORE_PATH=/apps/oracle/DBConnTestV2/truststore.jks	
+> <br>TRUSTSTORE_PASSWORD=OracleTrustStorePasswd					
+
 **MSSQL Example**
 > DB_VENDOR=MSSQL
 > <br>DB_HOST=192.168.1.5
@@ -76,24 +106,6 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 > <br>DB_USER=SI_USER
 > <br>DB_PASS=password
 > <br>DRIVER_PATH=/opt/apps/dbjar/jdbc/MSSQL/sqljdbc4.jar
-
-**Oracle using Service Name Example**
-> DB_VENDOR=Oracle
-> <br>DB_HOST=192.168.1.3
-> <br>DB_PORT=1521
-> <br>DB_DATA=SERVER.COMPANY.COM  (Service Name example)
-> <br>DB_USER=SI526
-> <br>DB_PASS=password
-> <br>DRIVER_PATH=C\:\\ORACLE\\Driver\\ojdbc7.jar
-
-**Oracle using SID Example**
-> DB_VENDOR=Oracle
-> <br>DB_HOST=192.168.1.4
-> <br>DB_PORT=1521
-> <br>DB_DATA=SERVER12C (SID example)
-> <br>DB_USER=SI_User
-> <br>DB_PASS=password
-> <br>DRIVER_PATH=/apps/oracle/drivers/ojdbc6.jar
 
 **DB2 LUW Example**
 > DB_VENDOR=DB2
