@@ -192,5 +192,5 @@ All done
 
 Please contact the creators of this tool via email
  * Andrey Furukin - andrey.furukin1@ibm.com
- * Frank Bocinec - fbocinec@us.ibm.com
+ * Frank Bocinec - bocinef1@us.ibm.com
  * Ryan Wood - woodry@us.ibm.com
