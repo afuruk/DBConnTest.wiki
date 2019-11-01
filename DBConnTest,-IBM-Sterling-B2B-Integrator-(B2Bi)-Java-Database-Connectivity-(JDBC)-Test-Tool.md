@@ -9,7 +9,7 @@ This tool meets the need of a Java Program for testing JDBC connections.  IBM St
 
 **Download**
 
-- [DBConnTestV2.zip](https://github.com/afuruk/DBConnTest/blob/master/DBConnTestV2.zip)
+- [DBConnTestV2.zip](https://github.com/afuruk/DBConnTest/raw/master/DBConnTestV2.zip)
 
 The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt.
 
