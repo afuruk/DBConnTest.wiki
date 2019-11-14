@@ -2,7 +2,7 @@
 
 **Overview**
 
-The B2Bi JDBC Tester (DBConnTest.jar) introduces a way to troubleshoot, validate, and test JDBC connections to a database.
+The B2Bi JDBC Tester (DBConnTestV2.jar) introduces a way to troubleshoot, validate, and test JDBC connections to a database.
 
 This tool meets the need of a Java Program for testing JDBC connections.  IBM Sterling B2B Integrator supports JDBC Type-4 drivers  to connect to a database.
 
@@ -56,11 +56,11 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 3)  Open command prompt to the directory with the extracted DBConnTest.zip files and the edited dbconntest.properties.
 
 > Execute the following command:
-`java -jar DBConnTest.jar`
+`java -jar DBConnTestV2.jar`
 
 4)  If testing a B2Bi connection use the same Java executable that the application is using.
-> Example Linux/Unix: `/tmp/DBConnTest]$ /path/to/B2Bi/install/jdk/bin/java -jar DBConnTest.jar`
-> <br>Example Windows: `C:\temp\DBConnTest> C:\path\to\B2Bi\install\jdk\bin\java.exe -jar DBConnTest.jar`
+> Example Linux/Unix: `/tmp/DBConnTest]$ /path/to/B2Bi/install/jdk/bin/java -jar DBConnTestV2.jar`
+> <br>Example Windows: `C:\temp\DBConnTest> C:\path\to\B2Bi\install\jdk\bin\java.exe -jar DBConnTestV2.jar`
 
 **Sample Execution**
 <br>
