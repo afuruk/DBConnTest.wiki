@@ -1,4 +1,4 @@
-<process name="ClusterBP">
+<pre><code><process name="ClusterBP">
   <sequence name="Start">
   
     <operation name="Timestamp Utility">
@@ -65,3 +65,4 @@
   </sequence>
 </process>
 
+</code></pre>
