@@ -1,7 +1,6 @@
 <process name="ClusterBP">
   <sequence name="Start">
   
-  <!--#### NODE1 #### -->
     <operation name="Timestamp Utility">
       <participant name="TimestampUtilService"/>
       <output message="TimestampUtilServiceTypeInputMessage">
@@ -26,7 +25,6 @@
       </input>
     </operation>
 
-  <!--#### NODE2 #### -->
     <operation name="Timestamp Utility">
       <participant name="TimestampUtilService"/>
       <output message="TimestampUtilServiceTypeInputMessage">
@@ -67,4 +65,3 @@
 
   </sequence>
 </process>
-
