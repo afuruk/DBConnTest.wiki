@@ -21,6 +21,7 @@ The zip file contains the DBConnTestV2.jar, dbconntest.properties and readme.txt
 - Test 3rd party pool connections
 - Troubleshoot "db connection failed" type errors
 - Validate database connection credentials such as user name, password, host name and port
+**_- Note:  Cannot be used to test SSL with DB2 at this time.  Feature will be available in future release. _**
 
 
 **Property File Parameters**
