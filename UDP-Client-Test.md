@@ -1,4 +1,4 @@
-`import java.net.DatagramSocket;
+import java.net.DatagramSocket;
 import java.net.DatagramPacket;
 import java.net.InetAddress;
 import java.io.IOException;
@@ -39,4 +39,3 @@ public class EchoClient {
         socket.close();
     }
 }
-`
